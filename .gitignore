@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Frontend dependencies and build output
+node_modules/
+frontend/dist/
+.vite/
+*.tsbuildinfo
+
+# Local secrets and agent configuration
+.env.*
+!.env.example
+.codex/
+.claude/
+*.pem
+*.key
+
+# Local runtime data and verification artifacts
+data/
+artifacts/
+recordings/
+.DS_Store
